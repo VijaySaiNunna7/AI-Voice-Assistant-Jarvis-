@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+.venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Audio/temp files
+*.mp3
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store

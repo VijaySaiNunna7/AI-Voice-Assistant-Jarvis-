@@ -1,0 +1,27 @@
+
+C:\Users\AppData\Local\Programs\Python\Python313\python.exe -m venv .venv
+
+
+.\.venv\Scripts\Activate.ps1
+
+python -m pip install --upgrade pip
+
+pip install SpeechRecognition pyttsx3 requests openai gTTS pygame pipwin
+
+
+or 
+
+# create venv using python 3.11
+py -3.11 -m venv .venv311
+.\.venv311\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install SpeechRecognition pyttsx3 requests openai gTTS pygame
+pip install pipwin
+pip install pyaudio
+
+
+
+
+py -3.11 -m venv .venv311
+.\.venv311\Scripts\Activate.ps1
+python -m pip install --upgrade pip
